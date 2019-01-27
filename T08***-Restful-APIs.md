@@ -28,4 +28,5 @@ Laut unserer JSON based database of reservations having the following reservatio
 
 Laut diese Informationen haben wir folgende RESTful APIs:
 
-siehe Abbildung...RESTful APIs...
+siehe das Document **RESTful APIs**
+
