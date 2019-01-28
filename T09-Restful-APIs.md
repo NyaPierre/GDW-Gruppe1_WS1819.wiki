@@ -1,12 +1,8 @@
 # **Externe APIS**
-Ich habe mich für eine **Logdify-API** entschieden. 
+Die **Nylas-Plattform** bietet eine moderne API, die mit vorhandenen E-Mail-Anbietern zusammenarbeitet. Die Integration Ihrer App in die **E-Mail-**, **Kontakt-** oder **Kalenderdaten** eines Benutzers ist einfach und schnell und macht die Arbeit mit alten Protokollen wie IMAP und MIME überflüssig.
 
-Mit der **Lodgify-API** kann der Benutzer bestimmte Vorgänge über REST-Anforderungen ausführen, z. B. neue Buchungen erstellen oder eine Liste der neuen abrufen. Die Liste der Vorgänge, die von der API bereitgestellt werden, wird mit der Zeit immer größer. Derzeit stehen jedoch nur die verfügbaren API-Vorgänge in Verbindung zum Reservierungssystem.
+Die API basiert auf der REST-Ideologie und bietet einfache und vorhersagbare URIs für den Zugriff auf und das Ändern von Objekten. Anforderungen unterstützen Standard-HTTP-Methoden wie GET, PUT, POST und DELETE sowie Standardstatuscodes. Antwort-Body sind immer UTF-8-codierte JSON-Objekte, sofern nicht ausdrücklich anders dokumentiert.
 
-Es gibt keine Anforderungslimits für die API-Aufrufe, aber jeder erkannte Missbrauch hat einen gesperrten Zugriff auf die API.
 
-Alle Anfragen und Antworten akzeptieren nur das JSON-Format und geben dieses zurück.
 
-## **BookingsApi**
 
-Damit kann man alle buchungs- und anfragebezogenen Vorgänge finden. API-Schlüssel zum Authentifizieren und Autorisieren des Benutzers.
