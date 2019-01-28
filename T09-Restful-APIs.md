@@ -1,4 +1,4 @@
-Laut unserer JSON based database of reservations having the following reservations in. a file reservations.json:
+Laut unserer **JSON** based database of reservations having the following reservations in. a file reservations.json:
 
 {
  "reservation1" : {
