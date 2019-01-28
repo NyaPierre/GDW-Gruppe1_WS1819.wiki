@@ -1,6 +1,6 @@
 # Thema: RaumReservierung
 # Projektleiter: Prof. Dr. Kristian Fischer
-# Teilnehmer: Raissa Tchounga Nya, ITM, Matrikelnummer: 11091277
+# Projektteilnehmer: Raissa Tchounga Nya, ITM, Matrikelnummer: 11091277
 
 
 ##  Inhaltsverzeichnis
@@ -17,3 +17,4 @@
 ### T11***Kalender
 ### T12***calendars
 ### T13***calendars {id}
+### T13***Fazit
