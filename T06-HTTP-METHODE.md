@@ -69,5 +69,30 @@ app.delete('/api/reservations/:id', (req, res) => {
 });
 
 ****Ändern von Daten – PUT****
+Ändern von Daten – PUT
+Ein entsprechendes URL-Request würde so aussehen:
+http://localhost:3000/api/reservations
+Mit diesem Body_Request,
+{ "firstname": "Manou"} 
+Antwort den Server mit dem neuen Objekt
+Der entsprechende Code mit ExpressJs um eine Response in POSTMAN zu bekommen ist folgendes:  
+ 
 
+app.put('/api/reservations/:id', (req, res) => {
+
+    // look up the reservation
+
+    const reservation = reservations.find(c => c.id === parseInt(req.params.id));
+    if(!reservation) res.status(404).send('The reservation with the given Id was not found');
+
+
+    // if not existing, return 404 Statuscode
+    // if existing, validate
+    // if invalid, return 404 Statuscode
+
+
+    reservation.name = req.body.name;  // update the reservation
+    res.send(reservation);            // and return the updated reservation to the client
+
+});
 
