@@ -1,4 +1,4 @@
-****Anzeigen von Daten – GET****
+# ****Anzeigen von Daten – GET****
 Ein entsprechendes URL-Request würde so aussehen:
 http://localhost:3000/api/reservations
 
@@ -14,7 +14,7 @@ app.get('/api/reservations/:id', (req, res) => {
 
 
 
-****Erzeugen von Daten: POST****
+# ****Erzeugen von Daten: POST****
 
 
 Ein entsprechendes URL-Request würde so aussehen:
@@ -45,7 +45,7 @@ app.post('/api/reservations', (req, res) => {
 
 
 
-****Delete von Daten – DELETE****
+# ****Delete von Daten – DELETE****
 Ein entsprechendes URL-Request würde so aussehen:
 http://localhost:3000/api/reservations/6
 Der entsprechende Code um eine Response in POSTMAN zu bekommen ist folgendes: 
@@ -68,7 +68,7 @@ app.delete('/api/reservations/:id', (req, res) => {
     res.send(reservation);
 });
 
-****Ändern von Daten – PUT****
+# ****Ändern von Daten – PUT****
 Ändern von Daten – PUT
 Ein entsprechendes URL-Request würde so aussehen:
 http://localhost:3000/api/reservations
